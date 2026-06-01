@@ -1,0 +1,48 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: white;
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffffff 50%, #f1fdf5 50%);
+}
+
+/* Sections */
+.section {
+  padding: 80px 0;
+}
+
+.title {
+  font-weight: bold;
+}
+
+/* Chat Box */
+.chat-box {
+  max-width: 500px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.client-msg {
+  background: #e6fff2;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: white;
+  padding: 20px;
+}
